@@ -2,7 +2,7 @@
 - https://gist.github.com/NicholasTD07/f4a0f50a89ffb14dece1
 
 # Clear Developer Tools
-- find `com.apple.DeveloperTools`
+- find `com.apple.DeveloperTools` in `/private/var/folders/`
 - delete content
 
 # Clear Xcode Cache
