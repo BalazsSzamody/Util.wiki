@@ -9,6 +9,12 @@
 - find `com.apple.dt.Xcode`
 - delete content
 
+# Clear Simulator Dead Containers
+- find `/Users/<UserName>/Library/Developer/CoreSimulator/Devices/`
+- Check by size and open large folders
+- find `data/Library/Caches/com.apple.containermanagerd/Dead`
+- delete
+
 # Clear Derived Data
 - find `DerivedData` folder
 - delete contant
